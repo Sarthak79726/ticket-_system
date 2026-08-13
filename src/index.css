@@ -1,0 +1,269 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Yatra+One&display=swap');
+@import "tailwindcss";
+
+:root {
+  --primary-orange: #d84315;
+  --primary-saffron: #ff6f00;
+  --saffron-light: #fff3e0;
+  --saffron-glow: rgba(255, 111, 0, 0.25);
+  --gold-accent: #ffc107;
+  --gold-dark: #b78103;
+  --bg-dark: #0b1325;
+  --bg-dark-card: #142038;
+  --bg-dark-hover: #1c2b48;
+  --text-light: #f8fafc;
+  --text-muted: #94a3b8;
+  --text-dark: #1e293b;
+  --bg-cream: #fffbf5;
+  --card-shadow: 0 10px 30px -5px rgba(216, 67, 21, 0.15);
+  --glass-bg: rgba(255, 255, 255, 0.85);
+  --font-main: 'Outfit', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-devanagari: 'Yatra One', cursive, serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-main);
+  background-color: var(--bg-dark);
+  color: var(--text-light);
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+/* Base Button Alignment & Layout Resets */
+button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+  outline: none;
+  white-space: nowrap;
+  vertical-align: middle;
+  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+button:active {
+  transform: scale(0.98);
+}
+
+button svg {
+  flex-shrink: 0;
+  display: inline-block;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #111827;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--primary-saffron);
+  border-radius: 5px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--primary-orange);
+}
+
+/* Maratha Heritage Decorative Bar */
+.maratha-top-border {
+  height: 4px;
+  background: linear-gradient(90deg, #d84315 0%, #ff6f00 35%, #ffc107 50%, #ff6f00 65%, #d84315 100%);
+}
+
+.saffron-badge {
+  background: linear-gradient(135deg, var(--primary-orange), var(--primary-saffron));
+  color: white;
+  padding: 4px 14px;
+  border-radius: 50px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  box-shadow: 0 4px 12px var(--saffron-glow);
+}
+
+.devanagari-title {
+  font-family: var(--font-devanagari);
+  letter-spacing: 1px;
+}
+
+.gradient-text {
+  background: linear-gradient(135deg, var(--primary-orange), var(--primary-saffron));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.gold-gradient-text {
+  background: linear-gradient(135deg, #ffd700, #ff8c00);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Button Variants with Perfect Alignment */
+.btn-saffron {
+  background: linear-gradient(135deg, var(--primary-orange) 0%, var(--primary-saffron) 100%);
+  color: white;
+  border: none;
+  padding: 10px 22px;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  box-shadow: 0 4px 15px rgba(216, 67, 21, 0.35);
+  font-size: 0.95rem;
+  white-space: nowrap;
+}
+
+.btn-saffron:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(216, 67, 21, 0.5);
+  background: linear-gradient(135deg, #bf360c 0%, #e65100 100%);
+}
+
+.btn-outline-saffron {
+  background: transparent;
+  color: #ff9800;
+  border: 1.5px solid var(--primary-saffron);
+  padding: 10px 22px;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  white-space: nowrap;
+}
+
+.btn-outline-saffron:hover {
+  background: rgba(255, 111, 0, 0.15);
+  border-color: #ff9800;
+  color: #ffffff;
+  transform: translateY(-2px);
+}
+
+.btn-gold {
+  background: linear-gradient(135deg, #ffc107 0%, #ff8f00 100%);
+  color: #0b1325;
+  border: none;
+  padding: 12px 26px;
+  border-radius: 10px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  box-shadow: 0 4px 15px rgba(255, 193, 7, 0.3);
+  white-space: nowrap;
+}
+
+.btn-gold:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 22px rgba(255, 193, 7, 0.5);
+}
+
+/* Navigation Button Bar Specific Styles */
+nav button {
+  white-space: nowrap;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Glassmorphism Card */
+.glass-card {
+  background: var(--glass-bg);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 111, 0, 0.15);
+  border-radius: 16px;
+  box-shadow: var(--card-shadow);
+}
+
+.dark-card {
+  background: var(--bg-dark-card);
+  border: 1px solid rgba(255, 193, 7, 0.15);
+  border-radius: 16px;
+  color: var(--text-light);
+  transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.dark-card:hover {
+  border-color: var(--primary-saffron);
+}
+
+/* Section Wrapper */
+.section-padding {
+  padding: 80px 24px;
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+@media (max-width: 768px) {
+  .section-padding {
+    padding: 50px 16px;
+  }
+}
+
+/* Pulse animation for live badge */
+@keyframes pulse-dot {
+  0% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.7); }
+  70% { transform: scale(1); box-shadow: 0 0 0 8px rgba(34, 197, 94, 0); }
+  100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(34, 197, 94, 0); }
+}
+
+.live-indicator {
+  width: 10px;
+  height: 10px;
+  background-color: #22c55e;
+  border-radius: 50%;
+  display: inline-block;
+  animation: pulse-dot 1.8s infinite;
+}
+
+/* Print CSS for E-Ticket */
+@media print {
+  body * {
+    visibility: hidden;
+  }
+  .printable-ticket, .printable-ticket * {
+    visibility: visible;
+  }
+  .printable-ticket {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    margin: 0;
+    padding: 20px;
+    background: white !important;
+    color: black !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+}
